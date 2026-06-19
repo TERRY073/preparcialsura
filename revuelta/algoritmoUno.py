@@ -12,4 +12,4 @@ CONTRASEÑA_BD="admin123"
 if(correo_usuario==CORREO_BD and contraseña_usuario==CONTRASEÑA_BD):
     print("Bienvenido AL SISTEMA ")
 else:
-    print("fallamos EN TU AUTENTICACION")        
+    print("FALLAMOS EN TU AUTENTICACION")        
